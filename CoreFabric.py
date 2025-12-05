@@ -29,7 +29,7 @@ class CoreFabric:
 
     def download(self, save_path):
         url = self.FABRIC_META + "versions/loader/" + self.chosen_version + "/" + self.loader + "/" + self.installer + "/server/jar"
-        with open(save_path + "fabric-server-mc." + self.chosen_version + "-loader." + self.loader + "-launcher." + self.installer + ".jar","wb") as f:
+        with open(save_path + f"fabric-server-mc.{self.chosen_version}-loader.{self.loader}-launcher.{self.installer}.jar","wb") as f:
             file = requests.get(url).content
             f.write(file)
 

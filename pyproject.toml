@@ -4,6 +4,6 @@ version = "0.1.0"
 description = "Downloads minecraft servers"
 requires-python = ">=3.13"
 dependencies = [
-    "pyqt5>=5.15.11",
+    "pyqt6>=6.10.0",
     "requests>=2.32.5",
 ]
